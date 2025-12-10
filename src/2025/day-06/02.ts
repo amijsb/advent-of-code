@@ -1,4 +1,4 @@
-import { rowsToColumns } from "@/helpers/rows-to-columns";
+import { rowsToColumns } from "../../../helpers/rows-to-columns";
 import { getDivisions, getInput, solveAssignment } from "./01";
 
 const parseProblems = (problems: string[]) => {
