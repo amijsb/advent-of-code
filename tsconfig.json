@@ -11,10 +11,7 @@
     "noFallthroughCasesInSwitch": true,
     "esModuleInterop": true,
     "skipLibCheck": true,
-    "forceConsistentCasingInFileNames": true,
-    "paths": {
-      "@/helpers/*": ["./helpers/*"]
-    }
+    "forceConsistentCasingInFileNames": true
   },
   "exclude": ["./templates"]
 }
