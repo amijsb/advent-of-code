@@ -5,7 +5,7 @@ export const getInput = (file: string) => {
   return fileContent.split("\n");
 };
 
-export const getCommonIdeas = (input: string[], mostOrLeast: "most" | "least") => {
+export const getCommonIds = (input: string[], mostOrLeast: "most" | "least") => {
   const uniqueIds = new Map();
 
   input.forEach((num) => {
@@ -28,7 +28,7 @@ export const getCommonIdeas = (input: string[], mostOrLeast: "most" | "least") =
 
 export const part01 = (file: string) => {
   const input = getInput(file);
-  const mostCommonIds = getCommonIdeas(input, "most");
+  const mostCommonIds = getCommonIds(input, "most");
 
   return mostCommonIds.reduce((a, b) => a * b, 1);
 };
