@@ -1,8 +1,8 @@
-import { part01 } from "./2025/day-07/01";
-import { part02 } from "./2025/day-07/02";
+import { part01 } from "./2026/day-01/01";
+import { part02 } from "./2026/day-01/02";
 
-const day = "day-07";
-const year = "2025";
+const day = "day-01";
+const year = "2026";
 
 const input = `./input/${year}/${day}/input.txt`;
 const testinput = `./input/${year}/${day}/test-input.txt`;
