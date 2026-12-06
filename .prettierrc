@@ -1,1 +1,4 @@
-"@humanoids/prettier-config"
+{
+  "trailingComma": "all",
+  "printWidth": 100
+}
